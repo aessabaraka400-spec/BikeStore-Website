@@ -36,3 +36,19 @@
 **Lesson**
 - Always check which account and email Git and the editor use before the first push.
 - Use small commits with clear messages so the history is easy to follow.
+---
+
+# Assignment 3: Deployment Notes
+
+I deployed my project on iximiuz Labs (Docker Playground, free plan).
+Git and Docker were already installed, so I only cloned my repo, built the image and ran the container.
+
+## Problems I faced
+
+1. **Different port.** On my own computer I used port 8081. On the VPS I used port 8080 (`-p 8080:80`). The container always listens on port 80 because it uses Nginx.
+
+2. **The site did not open from my browser.** Running the container was not enough. I had to expose port 8080 as public from the playground page to get a public link.
+
+3. **Limited time.** The free plan gives only about one hour, so I prepared the commands before starting.
+
+4. **Temporary link.** The public link stops working when the session ends, so I saved screenshots in `docs/screenshots/`.
