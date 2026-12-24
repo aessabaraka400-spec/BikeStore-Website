@@ -70,7 +70,9 @@ Provider: iximiuz Labs (Docker Playground, free plan, 4 vCPU, 10 GiB RAM)
 3. Build and run:
 
     docker build -t bikestore .
+    
    docker run -d -p 8080:80 --name bikestore bikestore
+   
    docker ps
 
 4. Expose port 8080 as public from the playground UI.
