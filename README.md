@@ -64,6 +64,7 @@ Provider: iximiuz Labs (Docker Playground, free plan, 4 vCPU, 10 GiB RAM)
 2. Clone the repository:
 
    git clone https://github.com/aessabaraka400-spec/BikeStore-Website.git
+   
    cd BikeStore-Website
 
 3. Build and run:
