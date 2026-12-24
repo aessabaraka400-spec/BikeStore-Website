@@ -77,6 +77,8 @@ Provider: iximiuz Labs (Docker Playground, free plan, 4 vCPU, 10 GiB RAM)
 
 4. Expose port 8080 as public from the playground UI.
 
+**Note:** On the VPS I used port 8080, but locally I used port 8081.
+
 ## Production URL
 https://6b2ccac293e40303baa6bcb2-7e742e.node-eu-10a1.iximiuz.com
 
